@@ -22,8 +22,8 @@ namespace BQ24.iOS
         public override bool FinishedLaunching(UIApplication app, NSDictionary options)
         {
             global::Xamarin.Forms.Forms.Init();
-            Plugin.LocalNotification.NotificationCenter.AskPermission();
             LoadApplication(new App());
+            Plugin.LocalNotification.NotificationCenter.AskPermission();
 
             return base.FinishedLaunching(app, options);
         }

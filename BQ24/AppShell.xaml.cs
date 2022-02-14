@@ -21,7 +21,7 @@ namespace BQ24
 
         private async void OnLocalNotificationTapped(NotificationEventArgs e)
         {
-            await Shell.Current.GoToAsync($"{e.Request.ReturningData}?ItemId={e.Request.NotificationId}");
+            await Shell.Current.GoToAsync($"{e.Request.ReturningData}");
         }
     }    
 }

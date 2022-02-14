@@ -1,5 +1,7 @@
 ﻿using System;
+using Xamarin.Forms;
 using Plugin.DeviceInfo;
+using System.Threading.Tasks;
 using Plugin.LocalNotification;
 using Plugin.LocalNotifications;
 
@@ -7,25 +9,29 @@ namespace BQ24.Helpers
 {
     public static class LocalNotify
     {
-        public async static void SendNotify(int notificationId, string title, string description, string page)
+        public static void SendNotify(string Id, string title, string description, string page)
         {
-            //Xam.Plugin.Notify не работае на UWP
-            if (CrossDeviceInfo.Current.Platform.ToString() == "Windows")
+            Task.Run(async() =>
             {
-                CrossLocalNotifications.Current.Show(title, description);
-            }
-            else
-            {
-                var notification = new NotificationRequest
+                //Xam.Plugin.Notify не работае на UWP
+                if (CrossDeviceInfo.Current.Platform.ToString() == "Windows")
                 {
-                    NotificationId = notificationId,
-                    Title = title,
-                    Description = description,
-                    ReturningData = page, 
-                    Schedule ={NotifyTime = DateTime.Now}
-                };
-                await NotificationCenter.Current.Show(notification);
-            }
+                    CrossLocalNotifications.Current.Show(title, description);
+                }
+                else
+                {
+                    var res = $"{page}?ItemId={Id}";
+                    var notification = new NotificationRequest
+                    {
+                        NotificationId = new Random().Next(1,9999999),
+                        Title = title,
+                        Description = description,
+                        ReturningData = res,
+                        Schedule = { NotifyTime = DateTime.Now }
+                    };
+                    await NotificationCenter.Current.Show(notification);
+                }
+            });
         }
     }
 }

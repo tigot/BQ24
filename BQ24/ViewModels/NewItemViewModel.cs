@@ -11,6 +11,10 @@ namespace BQ24.ViewModels
     {
         private string text;
         private string description;
+        public string startDate;
+        public string endDate;
+        public string employee;
+        public string toEmployee;
 
         public NewItemViewModel()
         {
@@ -30,6 +34,28 @@ namespace BQ24.ViewModels
         {
             get => text;
             set => SetProperty(ref text, value);
+        }
+        public string StartDate
+        {
+            get => startDate;
+            set => SetProperty(ref startDate, value);
+        }
+        public string EndDate
+        {
+            get => endDate;
+            set => SetProperty(ref endDate, value);
+        }
+
+        public string ToEmployee
+        {
+            get => toEmployee;
+            set => SetProperty(ref toEmployee, value);
+        }
+
+        public string Employee
+        {
+            get => employee;
+            set => SetProperty(ref employee, value);
         }
 
         public string Description
@@ -51,9 +77,13 @@ namespace BQ24.ViewModels
         {
             Item newItem = new Item()
             {
-                Id = new Random().Next(1,100),
+                Id = Guid.NewGuid().ToString(),
                 Text = Text,
-                Description = Description
+                Description = Description,
+                StartDate = StartDate,
+                EndDate = EndDate,
+                ToEmployee = ToEmployee,
+                Employee = Employee
             };
 
             await DataStore.AddItemAsync(newItem);

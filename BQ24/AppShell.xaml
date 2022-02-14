@@ -34,22 +34,17 @@
     </Shell.Resources>
 
     <TabBar Shell.BackgroundColor="#334e51" Shell.TabBarBackgroundColor="#334e51">
-        <Tab Title="Profile" Icon="icon_about.png">
-            <ShellContent
-                Title="About"
-                ContentTemplate="{DataTemplate local:AboutPage}"
-                Icon="icon_about.png"
-                Route="AboutPage" />
-            <ShellContent
-                Title="Login"
-                ContentTemplate="{DataTemplate local:LoginPage}"
-                Icon="icon_about.png"
-                Route="LoginPage" />
-        </Tab>
         <ShellContent
-            Title="Browse"
+            Title="Заявки"
             ContentTemplate="{DataTemplate local:ItemsPage}"
-            Icon="icon_feed.png" />
+            Icon="icon_about.png"
+            Route="ItemsPage" />
+        <ShellContent
+            Title="Новости"
+            ContentTemplate="{DataTemplate local:NewsPage}"
+            Icon="icon_feed.png"
+            Route="NewsPage" />
+
     </TabBar>
 
     <!--

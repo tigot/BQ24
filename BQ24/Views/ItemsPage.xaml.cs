@@ -1,20 +1,12 @@
 ﻿using BQ24.Models;
-using BQ24.ViewModels;
-using BQ24.Views;
-using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using Xamarin.Forms;
-using Xamarin.Forms.Xaml;
+using BQ24.ViewModels;
 
 namespace BQ24.Views
 {
     public partial class ItemsPage : ContentPage
     {
-        ItemsViewModel _viewModel;
+       readonly  ItemsViewModel _viewModel;
 
         public ItemsPage()
         {
@@ -27,6 +19,20 @@ namespace BQ24.Views
         {
             base.OnAppearing();
             _viewModel.OnAppearing();
+        }
+
+        private void ItemsListView_Scrolled(object sender, ItemsViewScrolledEventArgs e)
+        {
+
+        }
+
+        private void Button_Clicked(object sender, System.EventArgs e)
+        {
+            var button =  sender as Button;
+            var item = button.BindingContext as Item;
+            button.Text = "ЗАВЕРШИТЬ";
+            button.BackgroundColor = Color.Brown;
+            _viewModel.Items.Remove(item);
         }
     }
 }

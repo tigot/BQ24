@@ -1,13 +1,11 @@
 ﻿using BQ24.Services;
-using BQ24.Views;
-using System;
 using Xamarin.Forms;
-using Xamarin.Forms.Xaml;
 
 namespace BQ24
 {
     public partial class App : Application
     {
+        public static bool subscription = false;
 
         public App()
         {

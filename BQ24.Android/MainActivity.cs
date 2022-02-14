@@ -15,6 +15,7 @@ namespace BQ24.Droid
             this.SetTheme(Resource.Style.MyTheme_Splash);
             base.OnCreate(savedInstanceState);
 
+            NotificationCenter.CreateNotificationChannel();
             Xamarin.Essentials.Platform.Init(this, savedInstanceState);
             global::Xamarin.Forms.Forms.Init(this, savedInstanceState);
             LoadApplication(new App());
