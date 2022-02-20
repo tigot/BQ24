@@ -5,8 +5,9 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:BQ24.ViewModels"
     xmlns:model="clr-namespace:BQ24.Models"
+    Shell.NavBarIsVisible="True"
     x:Name="BrowseItemsPage"
-    Title="{Binding Title}">
+    Title="{Binding Title}" NavigationPage.HasNavigationBar="False" BackgroundColor="#FFFFFF">
 
     <ContentPage.ToolbarItems>
         <ToolbarItem Command="{Binding AddItemCommand}" Text="СОЗДАТЬ" />
@@ -27,6 +28,7 @@
                 <DataTemplate>
                     <StackLayout Padding="10" x:DataType="model:Item">
                         <Frame
+                            Margin="20"
                             BackgroundColor="#334e51"
                             CornerRadius="10"
                             HasShadow="True">

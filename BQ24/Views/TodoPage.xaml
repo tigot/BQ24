@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BQ24.Views.TodoPage">
+    <ContentPage.Content>
+        <StackLayout BackgroundColor="#eeeeee">
+            <Frame BackgroundColor="White" Margin="10" CornerRadius="10" WidthRequest="50" HeightRequest="300" Padding="15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="70"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Frame  Grid.Row="0" Grid.Column="0" Grid.RowSpan="3" CornerRadius="50" BackgroundColor="#eeeeee"></Frame>
+                    <Label Grid.Row="0" Grid.Column="1" Text="Арман Кульбаев" FontSize="15" TextColor="Black" FontAttributes="Bold"/>
+                    <Label Grid.Row="1" Grid.Column="1" Text="Задача" FontSize="10" TextColor="Gray"/>
+                    <Label Grid.Row="2" Grid.Column="1" Text="20 февраля 14:19" FontSize="10" TextColor="Gray"/>
+                    <Label Grid.Row="4" Grid.ColumnSpan="3" Text="Название Задачи" FontSize="15" TextColor="Black"/>
+                    <Label Grid.Row="5" Grid.ColumnSpan="3" Text="Красткое описание задачи" FontSize="10" TextColor="Black"/>
+                    <Frame Grid.Row="7" Grid.ColumnSpan="3" BackgroundColor="#eeeeee">
+                        <StackLayout>
+                            <Label Text="Локация: Ресторан" FontSize="10" TextColor="Black"/>
+                            <Label Text="Исполнитель: Арман Кульбаев" FontSize="10" TextColor="Black"/>
+                            <Label Text="Соисполнитель: Арман Кульбаев"  FontSize="10" TextColor="Black"/>
+                        </StackLayout>
+                    </Frame>
+                    <Label Grid.Row="8" Grid.ColumnSpan="3" FontSize="10" Text="Последний комментарии" TextColor="Gray"/>
+                    <Label Grid.Row="9" Grid.ColumnSpan="3" FontSize="10" Text="Краткое описание комментария" TextColor="Black"/>
+                </Grid>
+            </Frame>
+
+            <Frame BackgroundColor="White" Margin="10" CornerRadius="10" WidthRequest="50" HeightRequest="300" Padding="15">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="70"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Frame  Grid.Row="0" Grid.Column="0" Grid.RowSpan="3" CornerRadius="50" BackgroundColor="#eeeeee"></Frame>
+                    <Label Grid.Row="0" Grid.Column="1" Text="Арман Кульбаев" FontSize="15" TextColor="Black" FontAttributes="Bold"/>
+                    <Label Grid.Row="1" Grid.Column="1" Text="Задача" FontSize="10" TextColor="Gray"/>
+                    <Label Grid.Row="2" Grid.Column="1" Text="20 февраля 14:19" FontSize="10" TextColor="Gray"/>
+                    <Label Grid.Row="4" Grid.ColumnSpan="3" Text="Название Задачи" FontSize="15" TextColor="Black"/>
+                    <Label Grid.Row="5" Grid.ColumnSpan="3" Text="Красткое описание задачи" FontSize="10" TextColor="Black"/>
+                    <Frame Grid.Row="7" Grid.ColumnSpan="3" BackgroundColor="#eeeeee">
+                        <StackLayout>
+                            <Label Text="Локация: Ресторан" FontSize="10" TextColor="Black"/>
+                            <Label Text="Исполнитель: Арман Кульбаев" FontSize="10" TextColor="Black"/>
+                            <Label Text="Соисполнитель: Арман Кульбаев"  FontSize="10" TextColor="Black"/>
+                        </StackLayout>
+                    </Frame>
+                    <Label Grid.Row="8" Grid.ColumnSpan="3" FontSize="10" Text="Последний комментарии" TextColor="Gray"/>
+                    <Label Grid.Row="9" Grid.ColumnSpan="3" FontSize="10" Text="Краткое описание комментария" TextColor="Black"/>
+                </Grid>
+            </Frame>
+            
+            
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>

@@ -5,6 +5,7 @@
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:BQ24.Views"
     Title="BQ24"
+    Shell.NavBarIsVisible="False"
     Shell.BackgroundColor="#334e51"
     Shell.TabBarTitleColor="White"
     Shell.TabBarUnselectedColor="Gray">
@@ -33,12 +34,17 @@
         </ResourceDictionary>
     </Shell.Resources>
 
-    <TabBar Shell.BackgroundColor="#334e51" Shell.TabBarBackgroundColor="#334e51">
+    <TabBar Route="main" Shell.BackgroundColor="#334e51" Shell.TabBarBackgroundColor="#334e51">
         <ShellContent
             Title="Заявки"
             ContentTemplate="{DataTemplate local:ItemsPage}"
             Icon="icon_about.png"
             Route="ItemsPage" />
+        <ShellContent
+            Title="Задачи"
+            ContentTemplate="{DataTemplate local:TodoPage}"
+            Icon="icon_feed.png"
+            Route="Todo" />
         <ShellContent
             Title="Новости"
             ContentTemplate="{DataTemplate local:NewsPage}"

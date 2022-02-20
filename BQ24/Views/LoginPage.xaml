@@ -2,13 +2,17 @@
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:d="http://xamarin.com/schemas/2014/forms/design"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:viewmodels="clr-namespace:BQ24.ViewModels" x:DataType="viewmodels:LoginViewModel"
              mc:Ignorable="d"
+             Visual="Material"
              x:Class="BQ24.Views.LoginPage"
-             Shell.NavBarIsVisible="False">
-    <ContentPage.Content>
-        <StackLayout Padding="10,0,10,0" VerticalOptions="Center">
-            <Button VerticalOptions="Center" Text="Login" Command="{Binding LoginCommand}"/>
+             BackgroundColor="#334e51">
+    <Frame Margin="50,250" BackgroundColor="White" >
+        <StackLayout Padding="10,50">
+            <Label Text="Авторизация" HorizontalOptions="Center" VerticalOptions="Center" FontSize="20" FontAttributes="Bold"/>
+            <Entry x:Name="login" Text="{Binding Login}" Placeholder="Логин"></Entry>
+            <Entry x:Name="password" Text="{Binding Password}" Placeholder="Пароль" IsPassword="True"></Entry>
+            <Button Text="Вход" FontSize="20" Command="{Binding LoginCommand}" CornerRadius="5" BackgroundColor="Green" />
         </StackLayout>
-    </ContentPage.Content>
+    </Frame>
 </ContentPage>

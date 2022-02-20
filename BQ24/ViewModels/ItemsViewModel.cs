@@ -43,7 +43,7 @@ namespace BQ24.ViewModels
             MessagingCenter.Subscribe<Item>(this, "SubscribeItem", (item) =>
             {
                 IsBusy = true;
-                Device.BeginInvokeOnMainThread(() => {
+                Device.BeginInvokeOnMainThread(async () => {
                     string id = Items.FirstOrDefault(x => x.Id == item.Id)?.Id;
                     if (item.Id != id)
                     {
